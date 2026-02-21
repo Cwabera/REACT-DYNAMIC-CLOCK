@@ -1,0 +1,83 @@
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: Arial, sans-serif;
+  transition: all 0.3s ease;
+}
+
+/* Dark Theme */
+.container.dark {
+  background: linear-gradient(135deg, #141e30, #243b55);
+}
+
+.clock {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.container.dark .clock {
+  background: #1f1f1f;
+  color: white;
+}
+
+.clock h1 {
+  margin-bottom: 20px;
+}
+
+.clock h2 {
+  margin: 10px 0;
+  color: #555;
+}
+
+.container.dark h2 {
+  color: #ccc;
+}
+
+.clock h3 {
+  font-size: 2rem;
+  color: #667eea;
+}
+
+.container.dark h3 {
+  color: #9fa8ff;
+}
+
+/* Blinking Seconds */
+.seconds {
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+/* Button */
+button {
+  margin-top: 20px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #667eea;
+  color: white;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.container.dark button {
+  background: #9fa8ff;
+  color: #1f1f1f;
+}
